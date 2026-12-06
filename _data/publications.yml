@@ -21,6 +21,22 @@
 
 - category: "2026"
 
+- title: "Perception, Not Reasoning, Limits Visual Theory of Mind"
+  authors: "Mohamed Rayan Barhdadi, Syed Talal Wasim, Juergen Gall, Erchin Serpedin and Hasan Kurban"
+  venue: "NeurIPS, 2026"
+  badge: NeurIPS
+  image: assets/paper_imgs/tom.jpg
+  links:
+    Paper: https://arxiv.org/abs/2611.10694
+    Project page: https://kurbanintelligencelab.github.io/perception-not-reasoning/
+  bibtex: |
+    @inproceedings{barhdadi2026perception,
+      title={Perception, Not Reasoning, Limits Visual Theory of Mind},
+      author={Barhdadi, Mohamed Rayan and Wasim, Syed Talal and Gall, Juergen and Serpedin, Erchin and Kurban, Hasan},
+      booktitle={NeurIPS},
+      year={2026}
+    }
+
 - title: "Open-Vocabulary Long-term Action Anticipation"
   authors: "Syed Talal Wasim, Jinhui Yi, Hamid Suleman, Ahmad Javed, Yanan Luo, Muzammal Naseer and Juergen Gall"
   venue: "ECCV, 2026"
